@@ -1,0 +1,1 @@
+Welcome, here you will find documentation for the pipelines behind [GLAMR, the Great Lakes Atlas of Multi-Omics Research.](https://greatlakesomics.org/).
